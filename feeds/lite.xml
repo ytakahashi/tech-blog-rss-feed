@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>企業テックブログRSS (lite)</title>
+        <link>https://github.com/ytakahashi/tech-blog-rss-feed</link>
+        <description>企業のテックブログの更新をまとめたRSSフィードの軽量版</description>
+        <lastBuildDate>Sat, 02 Jan 2027 15:41:51 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>ytakahashi/tech-blog-rss-feed</generator>
+        <language>ja</language>
+        <copyright>ytakahashi/tech-blog-rss-feed (fork of yamadashy/tech-blog-rss-feed)</copyright>
+        <atom:link href="https://ytakahashi.github.io/tech-blog-rss-feed/feeds/lite.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[GitHub Copilot cloud agentの実行環境「Cloud」と「Actions」は何が違うのか？ | Alternative Architecture DOJO]]></title>
+            <link>https://aadojo.alterbooth.com/entry/2027/01/02/184305</link>
+            <guid isPermaLink="false">https://aadojo.alterbooth.com/entry/2027/01/02/184305</guid>
+            <pubDate>Sat, 02 Jan 2027 09:43:05 GMT</pubDate>
+            <description><![CDATA[GitHub Copilot cloud agentで選択できる2つの実行環境「Cloud」と「Actions」。それぞれの機能や開発環境の構成、管理者向けの設定、利用料金の違いを整理し、どのように使い分けるとよいのかを解説します。]]></description>
+        </item>
+        <item>
+            <title><![CDATA[【CloudFormation】PCへのインストール不要！人数分のAI-DLC環境（code-server）をAWSに作る | TechHarmony]]></title>
+            <link>https://blog.usize-tech.com/aidlc-training-environment-code-server/</link>
+            <guid isPermaLink="false">https://blog.usize-tech.com/?p=74592</guid>
+            <pubDate>Fri, 01 Jan 2027 00:30:06 GMT</pubDate>
+            <description><![CDATA[新年あけましておめでとうございます。本年もどうぞよろしくお願いいたします。 AWS内製化支援「テクニカルエスコート」担当の間世田です。 AI-DLCは、従来の開発手法と比べて、非エンジニアが開発に参加しやすくなることは大 […]]]></description>
+            <author>Shu Maseda</author>
+            <category>AWS</category>
+            <category>クラウド</category>
+            <category>AI-DLC</category>
+            <category>Amazon ALB</category>
+            <category>Amazon CloudFront</category>
+            <category>Amazon EC2</category>
+            <category>code-server</category>
+        </item>
+        <item>
+            <title><![CDATA[【Backstage】 ちょこっと backstageがNew frontend systemに対応しました。 | APC 技術ブログ]]></title>
+            <link>https://techblog.ap-com.co.jp/entry/2027/01/01/065000</link>
+            <guid isPermaLink="false">https://techblog.ap-com.co.jp/entry/2027/01/01/065000</guid>
+            <pubDate>Thu, 31 Dec 2026 21:50:00 GMT</pubDate>
+            <description><![CDATA[はじめに みなさんこんにちは。エーピーコミュニケーションズ ACS事業部 亀崎です。 新年あけましておめでとうございます。この記事は2027年1月1日の東京近郊の初日の出の時間に公開しています。 今回は正月ということもあり、今年の最初の投稿はおめでたい話をご紹介します。 chocott-backstageがNew frontend systemに対応 OSSとして公開している「ちょこっとBacks]]></description>
+        </item>
+        <item>
+            <title><![CDATA[新年のご挨拶 2027年 | historia Inc – 株式会社ヒストリア]]></title>
+            <link>https://historia.co.jp/archives/77627/</link>
+            <guid isPermaLink="false">https://historia.co.jp/?p=77627</guid>
+            <pubDate>Thu, 31 Dec 2026 15:13:23 GMT</pubDate>
+            <description><![CDATA[新年、あけましておめでとうございます！ 代表の佐々木です。 旧年は取引先の皆様、そしてコミュニティの皆様には、大変お世話になりました。本年もよろしくお願いいたします。 今年の年賀状は、『UN:Me』の少女と […]The post 新年のご挨拶 2027年 first appeared on historia Inc - 株式会社ヒストリア.]]></description>
+            <author>SasakiShun</author>
+            <category>お知らせ</category>
+        </item>
+        <item>
+            <title><![CDATA[2026年のはてなスタッフのアウトプットまとめ | Hatena Developer Blog]]></title>
+            <link>https://developer.hatenastaff.com/entry/2026/12/31/235500</link>
+            <guid isPermaLink="false">https://developer.hatenastaff.com/entry/2026/12/31/235500</guid>
+            <pubDate>Thu, 31 Dec 2026 14:55:00 GMT</pubDate>
+            <description><![CDATA[こんにちは、id:onk です。 今年も 1 年間のはてなスタッフの登壇まとめをしていきます。去年 は 90 件の登壇がありましたが、今年もほぼ同数の 91 件です。*1 それでは見ていきましょう。 2026-01-19 登壇前夜 「技術に取り残される」 不安への処方箋 -エキスパートとしてのキャリア- 2026-01-21 CRE Camp #4 ユーザー信頼性を支える現場の知見LT大会 202]]></description>
+        </item>
+        <item>
+            <title><![CDATA[2026、AIエージェントに関する話。 | NCDC テックブログのフィード]]></title>
+            <link>https://zenn.dev/ncdc/articles/07dd2eed07538a</link>
+            <guid isPermaLink="false">https://zenn.dev/ncdc/articles/07dd2eed07538a</guid>
+            <pubDate>Thu, 31 Dec 2026 11:26:05 GMT</pubDate>
+            <description><![CDATA[2026年は、AIエージェントのアプリやMCPサーバーをいくつか作り、記事にもしてきました。 この記事では、1年を振り返りながら、アプリとエージェントの関係がこれからどうなっていくのかを考えてみます。 Geminiに描いてもらった扉絵です。 2026年が始まった頃は、ClaudeやChatGPTが他のサービスとつながる機能は、まだ限られていました。 MCPやAgent Skillsは昨年からありま]]></description>
+            <author>いばらき</author>
+        </item>
+        <item>
+            <title><![CDATA[2026年の脆弱性と情報漏洩をおおざっぱに振り返る | ヘッドウォータースのフィード]]></title>
+            <link>https://zenn.dev/headwaters/articles/zenn-2026-security-review</link>
+            <guid isPermaLink="false">https://zenn.dev/headwaters/articles/zenn-2026-security-review</guid>
+            <pubDate>Thu, 31 Dec 2026 10:59:48 GMT</pubDate>
+            <description><![CDATA[参考: 参考: この記事は2026年12月31日時点の公表情報をもとに書いています。 件数は各社の公表値で、調査が続いている事案は数字が変わる可能性があります 2026年は、セキュリティのニュースがとにかく多い年でした。 特に10月と11月は、1,000万件を超える情報漏洩が毎週のように発表されていました。 年末なので、開発者に関係の深い出来事を日付と出典付きで振り返ります。 全部は追いきれないの]]></description>
+            <author>こばやし うきょう</author>
+        </item>
+        <item>
+            <title><![CDATA[Copilot code reviewの課金先が12月30日から組織に変わった、休み明けに確認する設定と予算 | ヘッドウォータースのフィード]]></title>
+            <link>https://zenn.dev/headwaters/articles/copilot-code-review-billing-organization</link>
+            <guid isPermaLink="false">https://zenn.dev/headwaters/articles/copilot-code-review-billing-organization</guid>
+            <pubDate>Thu, 31 Dec 2026 10:48:00 GMT</pubDate>
+            <description><![CDATA[参考: 2026年12月30日に、Copilot code reviewの課金先の初期設定が変わりました。 課金先を選んでいない組織では、Copilotのライセンスを持つメンバーのレビューが、リポジトリを所有するOrganizationに課金されます。 12月29日までは、メンバー本人のCopilotの利用枠が使われていました。 対象はCopilot BusinessとCopilot Enterp]]></description>
+            <author>こばやし うきょう</author>
+        </item>
+        <item>
+            <title><![CDATA[シミュレータなしでReact NativeアプリのE2Eを10倍以上速くする「petasos」を作ってみた | テラーノベル テックブログのフィード]]></title>
+            <link>https://zenn.dev/tellernovel_inc/articles/petasos-react-native-headless</link>
+            <guid isPermaLink="false">https://zenn.dev/tellernovel_inc/articles/petasos-react-native-headless</guid>
+            <pubDate>Thu, 31 Dec 2026 09:52:26 GMT</pubDate>
+            <description><![CDATA[こんにちは！テラーノベルでiOS/Android/Webとフロントエンド周りを担当している@kazutoyoです！ 最近、React NativeアプリのE2Eテストに「e2e」というフレームワークをプロダクションでも使っています。 ただ、モバイルアプリのE2EにはiOS SimulatorやAndroid Emulatorが必要で、どうしても実行時間が長くなります。 iOSの場合はCIでmacO]]></description>
+            <author>kazutoyo@TellerNovel</author>
+        </item>
+        <item>
+            <title><![CDATA[ゼスト開発組織の2026年の振り返り | ゼスト Tech Blog]]></title>
+            <link>https://techblog.zest.jp/entry/2026/12/31/183801</link>
+            <guid isPermaLink="false">https://techblog.zest.jp/entry/2026/12/31/183801</guid>
+            <pubDate>Thu, 31 Dec 2026 09:38:01 GMT</pubDate>
+            <description><![CDATA[株式会社ゼスト CTOの豊島です。 2024年、2025年と年末に振り返り記事を書いてきましたので、今年も書いてみようと思います。 昨年の記事を読み返してみると、AIコーディングツールをいろいろと試している様子が見て取れます。 2026年もいくつか試しているものの、主たるAIはClaudeになってきており、AIが開発プロセス全体に完全に組み込まれ、プロダクトそのものや開発以外の部門の業務にも広がっ]]></description>
+        </item>
+        <item>
+            <title><![CDATA[【code-server】独自ドメインなしで複数人の開発環境を作る ー CloudFront+内部ALBのパス振り分け | TechHarmony]]></title>
+            <link>https://blog.usize-tech.com/cloudfront-multi-access/</link>
+            <guid isPermaLink="false">https://blog.usize-tech.com/?p=74557</guid>
+            <pubDate>Thu, 31 Dec 2026 08:57:53 GMT</pubDate>
+            <description><![CDATA[こんにちは。AWS内製化支援「テクニカルエスコート」担当の間世田です。 みなさんは、code-serverを使ったことがありますでしょうか。 code-serverはVS Codeをブラウザで使えるようにするソフトウェア […]]]></description>
+            <author>Shu Maseda</author>
+            <category>AWS</category>
+            <category>Amazon ALB</category>
+            <category>Amazon CloudFront</category>
+            <category>Amazon EC2</category>
+            <category>AWS CloudFormation</category>
+            <category>code-server</category>
+        </item>
+        <item>
+            <title><![CDATA[git worktreeを作った順に並べる | 株式会社マインディア テックブログのフィード]]></title>
+            <link>https://zenn.dev/minedia/articles/4a966960b6de1b</link>
+            <guid isPermaLink="false">https://zenn.dev/minedia/articles/4a966960b6de1b</guid>
+            <pubDate>Thu, 31 Dec 2026 04:01:11 GMT</pubDate>
+            <description><![CDATA[git worktree list は、作った順には並びません。並べ替えのオプションもありません commondir の更新時刻と、HEAD のreflogの1行目の早いほうを使うと、作った順に並べられます worktreeをたくさん作る人や、worktreeの一覧を出すツールを作る人向けです。 zebra、mango、apple の順に、1秒以上あけてworktreeを作ると、一覧はこうなります]]></description>
+            <author>yu_yu_yu</author>
+        </item>
+        <item>
+            <title><![CDATA[データ不正の検知はAzureとMicrosoftの技術でどこまで組めるか | ヘッドウォータースのフィード]]></title>
+            <link>https://zenn.dev/headwaters/articles/fc1607e820b7d6</link>
+            <guid isPermaLink="false">https://zenn.dev/headwaters/articles/fc1607e820b7d6</guid>
+            <pubDate>Thu, 31 Dec 2026 03:00:07 GMT</pubDate>
+            <description><![CDATA[製造業では、検査成績書や試験データの書き換えが繰り返し公表されています。人による改ざん（測った値の書き換え）、捏造（測らずに値を作ること）、隠蔽の兆しを、データや記録に残る跡から拾い上げる仕組みを、この記事では「データ不正の検知」と呼びます。 研究、OSS、サービスの現状は、別の記事にまとめました。この記事では、同じ仕組みをAzureとMicrosoftの技術で組むとしたら、何が使えて、何を用意す]]></description>
+            <author>koki takeishi</author>
+        </item>
+        <item>
+            <title><![CDATA[とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編 | NCDC テックブログのフィード]]></title>
+            <link>https://zenn.dev/ncdc/articles/7fe346b2a75c9b</link>
+            <guid isPermaLink="false">https://zenn.dev/ncdc/articles/7fe346b2a75c9b</guid>
+            <pubDate>Thu, 31 Dec 2026 00:34:47 GMT</pubDate>
+            <description><![CDATA[これは数ヶ月、数年先に自分で見返すための備忘録だ。 2026年に経験したとある開発プロジェクトを技術的な観点で振り返ってみる。 よくあるバックエンドのAPIの開発だ。 今回はテストやレビューといった開発の進め方とAPIの設計について、振り返りや気づき、学びを書き溜めておくことにする。 DB周りの振り返りは以下記事に書いた。 PJ固有すぎる内容は書けないので、そこはご了承ください。 チームメンバーの]]></description>
+            <author>むーさん</author>
+        </item>
+        <item>
+            <title><![CDATA[人による改ざん・捏造・隠蔽はAIで検知できるのか：現在地と展望 | ヘッドウォータースのフィード]]></title>
+            <link>https://zenn.dev/headwaters/articles/4c51a24fcead21</link>
+            <guid isPermaLink="false">https://zenn.dev/headwaters/articles/4c51a24fcead21</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:06 GMT</pubDate>
+            <description><![CDATA[製造業では、検査成績書や試験データの書き換えが繰り返し公表されています。この記事では、人による改ざん（測った値の書き換え）、捏造（測らずに値を作ること）、隠蔽の兆しを、データや記録に残る跡から統計やAIで拾い上げる仕組みを「データ不正のAI検知」とこの記事では呼ぶことにします。 人によるデータ不正の検知が、2026年12月末時点のAI技術の進化で可能なのかという点のリサーチです。 AIの技術という]]></description>
+            <author>koki takeishi</author>
+        </item>
+        <item>
+            <title><![CDATA[仕事がうまく回る秘訣は、AIと一緒に情報を育てることだった | ROBOT PAYMENT TECH-BLOG]]></title>
+            <link>https://tech.robotpayment.co.jp/entry/2026/12/31/070000</link>
+            <guid isPermaLink="false">https://tech.robotpayment.co.jp/entry/2026/12/31/070000</guid>
+            <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+            <description><![CDATA[はじめに ROBOT PAYMENTで債権回収ロボのPMをしています、中尾です。 日々、社内でClaudeを使って業務をしています。会議資料、文書の下書き、要件のまとめなど、AIに依頼する場面が多くあります。こうすればうまくいくのではないか、と試しては、そこで起きた問題を解決することを繰り返してきました。その積み重ねで、仕事の仕方が変わってきました。この記事では、その経緯を順に紹介し、そこから得た]]></description>
+        </item>
+    </channel>
+</rss>
